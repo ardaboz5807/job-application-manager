@@ -1,13 +1,14 @@
 # Job Application Manager
 
-Eine einfache Java-Anwendung zur Verwaltung von Bewerbungen.
+A desktop application for keeping track of job applications in one place.
 
-## Funktionen
+Users can add applications, update their status, and filter them by different stages of the application process. Each entry includes details such as the company, position, location, and application date.
 
-- Bewerbungen hinzufügen
-- Bewerbungen anzeigen
-- Bewerbungsstatus bearbeiten
-- Bewerbungen löschen
-- Alle Bewerbungen löschen
-- Bewerbungen nach Status filtern
-- Daten dauerhaft speichern
+All data is stored locally in an SQLite database.
+
+## Built with
+
+- Java
+- Java Swing
+- SQLite & JDBC
+- Maven
